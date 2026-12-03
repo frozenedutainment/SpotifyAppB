@@ -13,6 +13,7 @@ def log_in():
         "admin": "wow",
         "blokz": "small",
         "freund": "NochEinPasswort456!",
+        "tester": "tester"
     }
     COOKIE_SECRET = "ein_langer_zufaelliger_geheimschluessel_fuer_cookies"
     COOKIE_NAME = "spotify_app_auth"
